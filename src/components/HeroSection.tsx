@@ -1,18 +1,15 @@
 import { ArrowRight, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBg from "@/assets/hero-bg.png";
+import { Link } from "react-router-dom";
 
 const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
-      {/* Background */}
+      {/* Animated background */}
       <div className="absolute inset-0">
-        <img
-          src={heroBg}
-          alt=""
-          className="w-full h-full object-cover opacity-40"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-accent/10" />
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl animate-pulse-glow" />
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/5 rounded-full blur-3xl animate-pulse-glow" style={{ animationDelay: '1.5s' }} />
       </div>
 
       <div className="container relative z-10 mx-auto px-4 text-center py-20">
@@ -23,15 +20,13 @@ const HeroSection = () => {
           </span>
         </div>
 
-        <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-6 max-w-4xl mx-auto">
-          Grow Your Social Media{" "}
-          <span className="text-gradient">Presence Instantly</span>
+        <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-6 max-w-5xl mx-auto">
+          Elevate Your Brand With{" "}
+          <span className="text-gradient">Digital Excellence</span>
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
-          Real followers, genuine engagement, and explosive growth across
-          Instagram, YouTube, TikTok, Spotify & more — delivered fast and
-          securely.
+          Social media growth, stunning websites, powerful branding, and creative design — all under one roof. We deliver results that matter.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -40,9 +35,9 @@ const HeroSection = () => {
             size="lg"
             className="bg-gradient-primary glow-blue border-0 text-lg px-8 py-6 font-semibold"
           >
-            <a href="#pricing">
-              Get Started Now <ArrowRight className="ml-2" size={20} />
-            </a>
+            <Link to="/contact">
+              Book a Consultation <ArrowRight className="ml-2" size={20} />
+            </Link>
           </Button>
           <Button
             asChild
@@ -50,7 +45,7 @@ const HeroSection = () => {
             size="lg"
             className="text-lg px-8 py-6 border-border hover:bg-secondary"
           >
-            <a href="#services">View Services</a>
+            <Link to="/social-media">Explore Services</Link>
           </Button>
         </div>
 

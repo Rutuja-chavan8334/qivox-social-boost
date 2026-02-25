@@ -12,7 +12,7 @@ const faqs = [
   },
   {
     q: "How fast is delivery?",
-    a: "Most orders begin processing within 5–30 minutes. Depending on the package, full delivery takes anywhere from a few hours to 3 days. Premium plans include instant delivery.",
+    a: "Most orders begin processing within 5–30 minutes. Depending on the package, full delivery takes anywhere from a few hours to 3 days.",
   },
   {
     q: "Do you provide real engagement?",
@@ -20,11 +20,11 @@ const faqs = [
   },
   {
     q: "What is your refund policy?",
-    a: "We offer a full refund if we fail to deliver your order within the promised timeframe. If you're unsatisfied for any reason, our support team will work with you to resolve it.",
+    a: "We offer a full refund if we fail to deliver your order within the promised timeframe. If you're unsatisfied, our support team will work with you to resolve it.",
   },
   {
     q: "Can I choose which platform to grow?",
-    a: "Of course! We support Instagram, YouTube, TikTok, Spotify, and more. You can also create custom multi-platform packages to suit your needs.",
+    a: "Of course! We support Instagram, YouTube, TikTok, Spotify, LinkedIn, Facebook, and more. You can also create custom multi-platform packages.",
   },
   {
     q: "Do I need to share my password?",
@@ -34,7 +34,7 @@ const faqs = [
 
 const FaqSection = () => {
   return (
-    <section id="faq" className="py-24 bg-background">
+    <section className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="font-display text-3xl md:text-5xl font-bold mb-4">
